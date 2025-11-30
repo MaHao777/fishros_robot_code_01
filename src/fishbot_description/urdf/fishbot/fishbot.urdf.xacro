@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="fishbot">
+<!-- 包含头文件 -->
+<!-- 机器人身体 -->
+<xacro:include filename="$(find fishbot_description)/urdf/fishbot/base.urdf.xacro"/>
+<!-- 机器人传感器 -->
+<xacro:include filename="$(find fishbot_description)/urdf/fishbot/sensor/camera.urdf.xacro"/>
+<xacro:include filename="$(find fishbot_description)/urdf/fishbot/sensor/imu.urdf.xacro"/>
+<xacro:include filename="$(find fishbot_description)/urdf/fishbot/sensor/laser.urdf.xacro"/>
+<!-- 调用宏生成机器人 -->
+<xacro:base_link length="0.12" radius="0.10"/>
+<xacro:imu_link imu_name="imu_center" xyz="0.0 0.0 0.0"/>
+<xacro:camera_link camera_name="front_camera" xyz="0.1 0.0 0.06"/>
+<xacro:laser_link xyz="0.0 0.0 0.11"/>
+
+</robot>

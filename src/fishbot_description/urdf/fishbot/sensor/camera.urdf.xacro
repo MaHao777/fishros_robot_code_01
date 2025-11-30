@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="first_robot">
+    <!-- 创建机器人部件宏 -->
+    <xacro:macro name="camera_link" params="camera_name xyz">
+        <!-- 机器人的IMU部件，惯性测量单位 -->
+        <link name="${camera_name}_link">
+            <!-- 外观描述 -->
+            <visual>
+                <!-- 偏移旋转量 -->
+                <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+                <!-- 几何形状 -->
+                <geometry>
+                    <box size="0.04 0.1 0.02"/>
+                </geometry>
+                <!-- 材质颜色 -->
+                <material name="black">
+                    <color rgba="0.0 0.0 0.0 0.5"/>
+                </material>
+            </visual>
+        </link>
+
+        <!-- 机器人关节 用于组合机器人的部件-->
+        <joint name="${camera_name}_joint" type="fixed">
+            <!-- 绑定关系 -->
+            <parent link="base_link"/>
+            <child link="${camera_name}_link"/>
+            <origin xyz="${xyz}" rpy="0.0 0.0 0.0"/>
+        </joint>
+    </xacro:macro>
+    <!-- 调用宏创建实体 -->
+</robot>

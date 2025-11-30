@@ -4,6 +4,7 @@
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.rviz
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.urdf
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/wheel.urdf.xacro
+/home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/caster.urdf.xacro
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.urdf.xacro
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/camera.urdf.xacro
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/imu.urdf.xacro
@@ -17,6 +18,7 @@
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.rviz
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.urdf
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/wheel.urdf.xacro
+/home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/caster.urdf.xacro
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.urdf.xacro
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/camera.urdf.xacro
 /home/maaaaa/chapter6/chapter6_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/imu.urdf.xacro

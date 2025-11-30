@@ -1,7 +1,10 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="first_robot">
     <!-- 创建机器人身体宏 -->
-    <xacro:macro name="base_link" params="length radius">
+    <xacro:macro name="base_xacro" params="length radius">
+        <!-- 添加地面虚拟部件 -->
+        <link name="base_footprint" />
+        <!-- 创建机器人身体 -->
         <link name="base_link">
             <!-- 部件外观描述 -->
             <visual>
@@ -17,6 +20,13 @@
                 </material>
             </visual>
         </link>
+        <!-- 创建地面投影点虚拟部件与身体关系 -->
+        <joint name="joint_name" type="fixed">
+            <origin xyz="0.0 0.0 ${length/2.0+0.05}" rpy="0 0 0"/>
+            <parent link="base_footprint"/>
+            <child link="base_link"/>
+            
+        </joint>
     </xacro:macro>
     <!-- 调用宏创建实体 -->
 </robot>

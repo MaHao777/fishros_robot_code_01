@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="first_robot">
     <!-- 创建万向轮宏 -->
-    <xacro:macro name="caster_link" params="caster_name radius xyz">
+    <xacro:macro name="caster_xacro" params="caster_name radius xyz">
         <link name="${caster_name}_link">
             <!-- 部件外观描述 -->
             <visual>

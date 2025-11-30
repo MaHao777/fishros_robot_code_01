@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="first_robot">
     <!-- 创建机器人部件宏 -->
-    <xacro:macro name="camera_link" params="camera_name xyz">
+    <xacro:macro name="camera_xacro" params="camera_name xyz">
         <!-- 机器人的IMU部件，惯性测量单位 -->
         <link name="${camera_name}_link">
             <!-- 外观描述 -->

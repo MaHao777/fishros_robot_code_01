@@ -1,22 +1,29 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="first_robot">
-    <!-- 创建机器人身体宏 -->
-    <xacro:macro name="wheel_xacro" params="wheel_name length radius">
+    <!-- 创建轮子宏 -->
+    <xacro:macro name="wheel_link" params="wheel_name length radius xyz">
         <link name="${wheel_name}_link">
             <!-- 部件外观描述 -->
             <visual>
                 <!-- 沿着自己中心的几何偏移旋转量 -->
-                <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+                <origin xyz="0.0 0.0 0.0" rpy="1.57079 0.0 0.0"/>
                 <!-- 几何形状(圆柱体) -->
                 <geometry>
                     <cylinder radius="${radius}" length="${length}"/>
                 </geometry>
                 <!-- 材质和颜色描述 -->
-                <material name="white">
-                    <color rgba="1.0 1.0 1.0 0.5"/>
+                <material name="yellow">
+                    <color rgba="1.0 1.0 0.0 0.8"/>
                 </material>
             </visual>
         </link>
+        <!-- 构建轮子关节 -->
+        <joint name="${wheel_name}_frame" type="continuous">
+            <origin xyz="${xyz}" rpy="0.0 0.0 0.0"/>
+            <parent link="base_link"/>
+            <child link="${wheel_name}_link"/>
+            <!-- 转动轴 -->
+            <axis xyz="0.0 1.0 0.0"/>
+        </joint>
     </xacro:macro>
-    <!-- 调用宏创建实体 -->
 </robot>

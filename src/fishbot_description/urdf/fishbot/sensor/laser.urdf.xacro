@@ -25,8 +25,8 @@
                     <cylinder radius="0.02" length="0.02"/>
                 </geometry>
                 <!-- 材质颜色 -->
-                <material name="black">
-                    <color rgba="0.2 0.0 0.0 1.0"/>
+                <material name="red">
+                    <color rgba="1.0 0.0 0.0 1.0"/>
                 </material>
             </visual>
         </link>

@@ -14,7 +14,7 @@
                 </geometry>
                 <!-- 材质颜色 -->
                 <material name="black">
-                    <color rgba="1.0 0.0 0.0 0.5"/>
+                    <color rgba="0.0 0.0 0.0 0.5"/>
                 </material>
             </visual>
         </link>
